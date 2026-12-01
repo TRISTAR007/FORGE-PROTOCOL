@@ -4,7 +4,7 @@ import { useCallback, useMemo } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useProgress } from '@/context/progress-context';
 import { getCoach, type Coach, type CoachEvent } from '@/lib/coaches';
-import { coachLine, speakAsCoach } from '@/lib/coach-voice';
+import { coachLine, speakCoachLine } from '@/lib/coach-voice';
 import { LOCALE_SPEECH, isLocale } from '@/i18n/config';
 
 /** The person's chosen coach, plus helpers to get a line and speak it in the coach's voice. */
@@ -30,7 +30,7 @@ export function useCoach(override?: Coach) {
   const say = useCallback(
     (event: CoachEvent, vars: Record<string, string | number> = {}, seed = 0, force = false) => {
       const text = line(event, vars, seed);
-      if (settings.voice || force) speakAsCoach(coach, text, speechLang);
+      if (settings.voice || force) speakCoachLine(coach, event, seed, text, speechLang);
       return text;
     },
     [line, settings.voice, coach, speechLang]

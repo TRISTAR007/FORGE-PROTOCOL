@@ -29,7 +29,7 @@ export function NativeBridge() {
 
       await SplashScreen.hide().catch(() => {});
       await StatusBar.setStyle({ style: Style.Dark }).catch(() => {});
-      await StatusBar.setBackgroundColor({ color: '#0C0A1D' }).catch(() => {});
+      await StatusBar.setBackgroundColor({ color: '#121216' }).catch(() => {});
 
       const back = await App.addListener('backButton', ({ canGoBack }) => {
         if (canGoBack) window.history.back();

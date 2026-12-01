@@ -224,7 +224,7 @@ export function PlanQuestion({ step, draft, onChange }: { step: number; draft: P
           type="checkbox"
           checked={draft.medical}
           onChange={(e) => set({ medical: e.target.checked })}
-          className="mt-0.5 h-4 w-4 accent-[#FF4D94]"
+          className="mt-0.5 h-4 w-4 accent-[#9A8FE0]"
         />
         <span>
           <span className="block text-sm font-semibold">{t('medical')}</span>

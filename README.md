@@ -1,8 +1,8 @@
 # Level Up Dojo
 
-**Free anime-style workouts, coaches and community — for anime fans and everyone else.**
+**Serious, free training with original fighter-coaches — for anime fans and everyone else.**
 
-A 365-day home and gym training app guided by an original cast of anime-style coaches, with voice coaching, XP and belts, 30-day Training Arcs, nutrition for six world regions, a live community, 12 languages, and Android / iOS apps.
+A 365-day home and gym training app led by five original fighter-coaches, with an animated demo for every exercise, recorded coach voices, XP and belts, 30-day Training Arcs, nutrition for six world regions, a live community, 12 languages, and Android / iOS apps.
 
 - **Stack:** Next.js 16 (App Router) · TypeScript · Tailwind CSS · Supabase (Auth, Postgres, Storage, Realtime) · next-intl · Capacitor 8
 - **Auth:** Email/password + "Continue with Google", via Supabase Auth
@@ -12,7 +12,13 @@ A 365-day home and gym training app guided by an original cast of anime-style co
 
 ## What's inside
 
-**Coaches** — eight original characters (Kaito, Sensei Ren, Mika, Ryu, Aiko, Zara, Leo, Nova) plus Mochi the mascot. Each has a specialty, a personality, their own lines for every moment of a workout, and a voice profile (pitch, pace, gender) for the browser's built-in speech engine. The coach greets you on the dashboard, talks you through guided sessions with animated reactions, and appears on your share cards. *All characters are original; no existing anime IP is used.*
+**Look** — a dark charcoal "underground gym" theme (not pitch black) with one steel-lavender accent, condensed uppercase headings (Oswald) and clean body text (Inter). Calm motion, no cartoon bounce.
+
+**Coaches** — five original, faceless fighters shown only as rim-lit silhouettes: **Zero** (the Mercenary — push & bodyweight), **Rook** (the Street Hunter — legs, speed & HIIT), **Vael** (the Iron Wanderer — pull, grip & endurance), **Oni** (the Apex — strength & equipment) and **Shin** (the Still Fist — core, mobility & recovery). Each has a specialty, terse lines for every moment of a workout, and a recorded voice. *All characters are original; no existing anime character, likeness or voice is used.*
+
+**Voices** — each coach's fixed English lines (greetings, session starts, finishes, records — 40 clips in `public/audio/coaches/`) were recorded with ElevenLabs library voices and play as audio. Lines with live numbers (sets, reps, seconds) and other languages use the browser's speech engine with a deep per-coach pitch and pace. See `src/lib/coach-audio.ts`.
+
+**Exercise animations** — every one of the 136 exercises has a looping animated demo: a faceless silhouette performing the move, rim-lit in the coach's color, with equipment drawn in (dumbbells, barbell, kettlebell, bench, box, bar, cable). Moves are written as a few key poses and solved with two-bone inverse kinematics (`src/lib/motion/`), so they're tiny, sharp at any size, work offline, and pause when off-screen.
 
 **Training**
 - A 365-day program in three versions — **Home (bodyweight)**, **Home (dumbbells)** and **Full gym** — across six phases that genuinely get harder.
@@ -27,7 +33,7 @@ A 365-day home and gym training app guided by an original cast of anime-style co
 - **Plan questionnaire** — goal, experience, gear, minutes per day and sore spots. It tunes quest targets and recommended workouts, and **swaps exercises that load an injured area** (knees, lower back, shoulders, wrists, or low-impact only) for gentler ones, with a clear "see a professional" note.
 - **Arc bosses** — each 30-day Arc ends in a timed boss fight (tap per rep, or hold-to-damage for planks and hangs) that unlocks after 20 training days.
 - **Guild raids** — join one of four guilds; every week the whole community fights one raid boss together, and workouts, quests and boss wins deal damage automatically (clamped and rate-limited on the server).
-- **Hero avatar** — an original chibi avatar drawn in SVG (no image downloads) with 64 parts that unlock through levels, ranks, quests and bosses. It shows in the top bar, the Hero page and chat.
+- **Hero avatar** — a faceless, rim-lit silhouette avatar drawn in SVG (no image downloads) with 58 parts that unlock through levels, ranks, quests and bosses. It shows in the top bar, the Hero page and chat.
 
 **Progress & motivation** — XP for everything you log, levels and belts (White Belt → Legend), a 365-day heatmap, 26 badges, personal bests, measurement and strength charts, private progress photos with a before/after slider, missed-day recovery, and a shareable progress card.
 
@@ -154,7 +160,11 @@ npx capacitor-assets generate --android --ios
 
 ## Coach artwork
 
-The coach portraits were AI-generated in the Figma file **"Level Up Dojo — Coach Art"**. Full-resolution originals are in `art/coaches/` (kept out of git); the web-optimized versions are in `public/images/coaches/`. To add a coach, generate a portrait in the same style, export a 768 px and a 160 px WebP, and add an entry to `src/lib/coaches.ts`.
+The coach portraits were AI-generated in the Figma file **"Level Up Dojo — Coach Art"** as backlit, faceless silhouettes. Full-resolution originals are in `art/coaches-v2/` (kept out of git); the web versions are 640 px and 160 px WebP files in `public/images/coaches/`. To add a coach, generate a portrait in the same style, add an entry to `src/lib/coaches.ts`, and record its lines.
+
+**Voice licensing:** the clips were made on an ElevenLabs **free** plan. ElevenLabs' free tier doesn't allow commercial use, so upgrade to a paid plan (Starter or above) and re-generate the clips before you monetize the app.
+
+**Exercise photos:** the original reference photos in `public/images/exercises/` show a character from an existing anime with its logo. They're now only one tap away in the exercise detail view (the animation is the default). Replace or remove them before publishing to the app stores.
 
 ---
 

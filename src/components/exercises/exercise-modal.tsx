@@ -1,6 +1,8 @@
 'use client';
 
+import { useState } from 'react';
 import Image from 'next/image';
+import { ExerciseAnimation } from './exercise-animation';
 import { CalendarDays, Dumbbell, Heart, Trophy } from 'lucide-react';
 import { Modal } from '@/components/ui/modal';
 import { Badge } from '@/components/ui/badge';
@@ -16,20 +18,34 @@ export function ExerciseModal({ exercise, onClose }: { exercise: Exercise | null
   const usage = exercise ? getExerciseUsage(exercise.key) : [];
   const best = exercise ? getPersonalBests(progress.sessionLogs).get(exercise.key) : undefined;
   const saved = exercise ? progress.favoriteExercises.includes(exercise.key) : false;
+  const [showPhoto, setShowPhoto] = useState(false);
 
   return (
     <Modal open={!!exercise} onClose={onClose} size="md" title={exercise?.name}>
       {exercise ? (
         <div className="-m-5">
           <div className="relative aspect-[16/10] w-full bg-surface">
-            {exercise.image ? (
+            {showPhoto && exercise.image ? (
               <Image src={exercise.image} alt={exercise.name} fill className="object-cover" sizes="600px" />
             ) : (
-              <div className="flex h-full w-full flex-col items-center justify-center gap-2 text-ink-faint">
-                <Dumbbell size={48} strokeWidth={1.5} />
-                <span className="font-mono text-[11px] uppercase tracking-wider">{exercise.muscles.join(' · ')}</span>
+              <div className="halftone absolute inset-0">
+                <div className="mx-auto h-full max-w-[340px]">
+                  <ExerciseAnimation exerciseKey={exercise.key} category={exercise.category} title={exercise.name} />
+                </div>
               </div>
             )}
+            <span className="absolute bottom-2 start-3 flex items-center gap-1 font-mono text-[10px] uppercase tracking-wider text-ink-faint">
+              <Dumbbell size={11} /> {exercise.muscles.slice(0, 3).join(' · ')}
+            </span>
+            {exercise.image ? (
+              <button
+                type="button"
+                onClick={() => setShowPhoto((v) => !v)}
+                className="absolute bottom-2 end-3 rounded-xs bg-bg/80 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-ink-muted hover:text-ink"
+              >
+                {showPhoto ? 'Animation' : 'Photo'}
+              </button>
+            ) : null}
           </div>
           <div className="p-5">
             <div className="flex flex-wrap items-center justify-between gap-2">

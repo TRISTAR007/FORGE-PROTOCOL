@@ -1,11 +1,12 @@
 import type { Config } from 'tailwindcss';
 
 /*
- * Level Up Dojo theme — "night dojo": deep indigo surfaces, hot-pink
- * primary, gold + aqua accents.
+ * Level Up Dojo theme — "underground gym": charcoal surfaces (dark, not
+ * pitch black), a single muted steel-lavender accent, muted gold for XP and
+ * crimson for effort. Serious enough for anyone, manga-tinged for anime fans.
  *
  * Token names are historical (the app began as "FORGE Protocol"):
- *   forge = primary accent (hot pink)   brass = gold accent
+ *   forge = primary accent (steel lavender)   brass = gold accent
  * They are kept so the ~70 components using them didn't need renaming;
  * only the values changed.
  */
@@ -16,49 +17,49 @@ const config: Config = {
     extend: {
       colors: {
         bg: {
-          DEFAULT: '#0C0A1D',
-          raised: '#130F2A',
+          DEFAULT: '#121216',
+          raised: '#17171C',
         },
         surface: {
-          DEFAULT: '#16122E',
-          raised: '#1E1940',
-          hover: '#262050',
+          DEFAULT: '#1C1C22',
+          raised: '#24242B',
+          hover: '#2C2C35',
         },
         line: {
-          DEFAULT: '#2E2758',
-          faint: '#1E1A3B',
+          DEFAULT: '#33333D',
+          faint: '#24242B',
         },
         ink: {
-          DEFAULT: '#F6F2FF',
-          muted: '#BDB5E0',
-          faint: '#9C94C6',
+          DEFAULT: '#EDEBF2',
+          muted: '#B0ADBC',
+          faint: '#8A8797',
         },
         forge: {
-          DEFAULT: '#FF4D94',
-          hover: '#FF75AE',
-          dim: '#3A1534',
-          soft: '#4D1B45',
+          DEFAULT: '#9A8FE0',
+          hover: '#B2A9EE',
+          dim: '#25223A',
+          soft: '#2F2B4A',
         },
         brass: {
-          DEFAULT: '#FFC94A',
-          hover: '#FFD877',
-          dim: '#33290F',
+          DEFAULT: '#D4A84F',
+          hover: '#E2BD6C',
+          dim: '#2E2615',
         },
         violet: {
-          DEFAULT: '#8B5CF6',
-          dim: '#2A1E52',
+          DEFAULT: '#7B6FD0',
+          dim: '#221F38',
         },
         aqua: {
-          DEFAULT: '#3DE3F5',
-          dim: '#0F2F3A',
+          DEFAULT: '#6CB4D9',
+          dim: '#142531',
         },
         ok: {
-          DEFAULT: '#4ADE80',
-          dim: '#12301F',
+          DEFAULT: '#5BBF85',
+          dim: '#15281E',
         },
         danger: {
-          DEFAULT: '#FF6B7A',
-          dim: '#3A1520',
+          DEFAULT: '#E0525E',
+          dim: '#33161B',
         },
       },
       fontFamily: {
@@ -67,21 +68,21 @@ const config: Config = {
         mono: ['var(--font-mono)', 'ui-monospace', 'monospace'],
       },
       borderRadius: {
-        xs: '6px',
-        sm: '8px',
-        md: '12px',
-        lg: '16px',
-        xl: '20px',
+        xs: '3px',
+        sm: '5px',
+        md: '8px',
+        lg: '10px',
+        xl: '12px',
       },
       backgroundImage: {
-        'brand-gradient': 'linear-gradient(135deg, #FF4D94 0%, #8B5CF6 100%)',
-        'gold-gradient': 'linear-gradient(135deg, #FFC94A 0%, #FF8A3D 100%)',
+        'brand-gradient': 'linear-gradient(135deg, #9A8FE0 0%, #5E54A8 100%)',
+        'gold-gradient': 'linear-gradient(135deg, #E2BD6C 0%, #B8862F 100%)',
       },
       boxShadow: {
-        card: '0 1px 0 0 rgba(255,255,255,0.03) inset, 0 10px 30px -14px rgba(8,4,30,0.8)',
-        raised: '0 18px 44px -16px rgba(8,4,30,0.85)',
-        glow: '0 0 0 1px rgba(255,77,148,0.35), 0 0 26px -4px rgba(255,77,148,0.5)',
-        'glow-violet': '0 0 0 1px rgba(139,92,246,0.35), 0 0 30px -4px rgba(139,92,246,0.55)',
+        card: '0 1px 0 0 rgba(255,255,255,0.03) inset, 0 10px 30px -16px rgba(0,0,0,0.75)',
+        raised: '0 18px 44px -18px rgba(0,0,0,0.8)',
+        glow: '0 0 0 1px rgba(154,143,224,0.28), 0 8px 24px -10px rgba(154,143,224,0.35)',
+        'glow-violet': '0 0 0 1px rgba(123,111,208,0.3), 0 8px 26px -10px rgba(123,111,208,0.4)',
       },
       keyframes: {
         fadeIn: {
@@ -117,31 +118,28 @@ const config: Config = {
         // Coach animations
         float: {
           '0%, 100%': { transform: 'translateY(0)' },
-          '50%': { transform: 'translateY(-8px)' },
+          '50%': { transform: 'translateY(-3px)' },
         },
         breathe: {
           '0%, 100%': { transform: 'scale(1)' },
           '50%': { transform: 'scale(1.025)' },
         },
         hype: {
-          '0%, 100%': { transform: 'translateY(0) rotate(0deg) scale(1)' },
-          '25%': { transform: 'translateY(-10px) rotate(-2deg) scale(1.03)' },
-          '50%': { transform: 'translateY(0) rotate(0deg) scale(1)' },
-          '75%': { transform: 'translateY(-6px) rotate(2deg) scale(1.02)' },
+          '0%, 100%': { transform: 'scale(1)' },
+          '50%': { transform: 'scale(1.025)' },
         },
         shake: {
           '0%, 100%': { transform: 'translateX(0)' },
-          '20%, 60%': { transform: 'translateX(-3px)' },
-          '40%, 80%': { transform: 'translateX(3px)' },
+          '20%, 60%': { transform: 'translateX(-1.5px)' },
+          '40%, 80%': { transform: 'translateX(1.5px)' },
         },
         auraPulse: {
-          '0%, 100%': { opacity: '0.45', transform: 'scale(0.96)' },
-          '50%': { opacity: '0.9', transform: 'scale(1.06)' },
+          '0%, 100%': { opacity: '0.35' },
+          '50%': { opacity: '0.6' },
         },
         pop: {
-          '0%': { transform: 'scale(0.6)', opacity: '0' },
-          '60%': { transform: 'scale(1.08)', opacity: '1' },
-          '100%': { transform: 'scale(1)', opacity: '1' },
+          '0%': { transform: 'translateY(4px)', opacity: '0' },
+          '100%': { transform: 'none', opacity: '1' },
         },
         spinSlow: {
           '0%': { transform: 'rotate(0deg)' },
@@ -159,12 +157,12 @@ const config: Config = {
         ember: 'ember 2.4s ease-in-out infinite',
         confetti: 'confetti 3s cubic-bezier(0.2, 0.6, 0.4, 1) forwards',
         pulseRing: 'pulseRing 1s ease-in-out infinite',
-        float: 'float 4s ease-in-out infinite',
+        float: 'float 6s ease-in-out infinite',
         breathe: 'breathe 3.2s ease-in-out infinite',
-        hype: 'hype 0.9s ease-in-out infinite',
+        hype: 'hype 2.4s ease-in-out infinite',
         shake: 'shake 0.35s ease-in-out infinite',
-        auraPulse: 'auraPulse 1.6s ease-in-out infinite',
-        pop: 'pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3) both',
+        auraPulse: 'auraPulse 4s ease-in-out infinite',
+        pop: 'pop 0.25s ease-out both',
         spinSlow: 'spinSlow 40s linear infinite',
         slideUp: 'slideUp 0.4s ease both',
       },

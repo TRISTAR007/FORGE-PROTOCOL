@@ -38,7 +38,7 @@ export const BossEmblem = memo(function BossEmblem({
         width: size,
         height: size,
         backgroundImage: `radial-gradient(circle at 35% 30%, ${boss.colors[0]}, ${boss.colors[1]} 75%)`,
-        boxShadow: `0 0 0 3px #0C0A1D, 0 0 0 5px ${boss.colors[0]}66`,
+        boxShadow: `0 0 0 3px #121216, 0 0 0 5px ${boss.colors[0]}66`,
       }}
     >
       <Icon size={Math.round(size * 0.48)} className="text-white drop-shadow" strokeWidth={2.2} />

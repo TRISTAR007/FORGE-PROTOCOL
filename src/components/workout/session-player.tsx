@@ -1,6 +1,6 @@
 'use client';
 
-import Image from 'next/image';
+import { ExerciseAnimation } from '@/components/exercises/exercise-animation';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import {
@@ -630,9 +630,16 @@ export function SessionPlayer({
           )}
 
           <div className="mt-5 flex max-w-sm items-center gap-3">
-            <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-sm bg-surface-raised">
-              {shownExercise?.image ? (
-                <Image src={shownExercise.image} alt="" fill className="object-cover" sizes="56px" />
+            <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-md border border-line bg-surface sm:h-36 sm:w-36">
+              {shownExercise ? (
+                <ExerciseAnimation
+                  key={shownExercise.key}
+                  exerciseKey={shownExercise.key}
+                  category={shownExercise.category}
+                  accent={coach.colors[0]}
+                  paused={paused}
+                  title={shownExercise.name}
+                />
               ) : (
                 <div className="flex h-full w-full items-center justify-center text-ink-faint">
                   <Dumbbell size={20} />

@@ -44,10 +44,10 @@
     "legend": "Efsane"
   },
   "landing": {
-    "badge": "Sonsuza dek ücretsiz · Anime koçlar · Küresel topluluk",
+    "badge": "Sonsuza dek ücretsiz · Dövüşçü koçlar · Küresel topluluk",
     "titleA": "Gerçek hayatta seviye atla.",
     "titleB": "Antrenman arkın bugün başlıyor.",
-    "subtitle": "Özgün anime tarzı koçlardan oluşan bir ekibin rehberliğinde ücretsiz ev ve spor salonu antrenmanları — sesli koçluk, XP, kuşaklar ve dünya çapında bir toplulukla.",
+    "subtitle": "Beş özgün dövüşçü koçla evde ve salonda ciddi antrenman — her hareket için animasyonlu gösterim, sesli koçluk, XP, rütbeler ve dünya çapında bir topluluk.",
     "ctaStart": "Ücretsiz antrenmana başla",
     "ctaContinue": "Antrenmanına devam et",
     "ctaSignIn": "Zaten hesabım var",
@@ -59,7 +59,7 @@
     "statCoaches": "Koç",
     "statLanguages": "Dil",
     "coachesTitle": "Koçlarınla tanış",
-    "coachesSubtitle": "Her birinin kendi uzmanlığı, kişiliği ve sesi olan sekiz özgün karakter. Birini seç — istediğin zaman değiştir.",
+    "coachesSubtitle": "Her biri kendi disiplinine sahip beş özgün dövüşçü. Birini seç — istediğin zaman değiştir.",
     "featuresTitle": "Seviye atlamak için ihtiyacın olan her şey",
     "f1Title": "365 günlük antrenman arkı",
     "f1Body": "Gerçekten zorlaşan altı aşama — evde ekipmansız, dambılla ya da tam donanımlı salonda.",
@@ -84,7 +84,7 @@
     "q1": "Gerçekten ücretsiz mi?",
     "a1": "Evet. Tüm antrenmanlar, koçlar, Arklar ve topluluk ücretsiz.",
     "q2": "Anime sevmem gerekiyor mu?",
-    "a2": "Hiç gerekmiyor. Koçlar eğlence ve kişilik katar ama antrenman ciddidir: net talimatlar, setler, tekrarlar, dinlenme zamanlayıcıları ve ilerleme takibi.",
+    "a2": "Hiç gerek yok. Koçlar tavrı getirir ama antrenman gerçek: animasyonlu gösterimler, setler, tekrarlar, dinlenme sayaçları ve ilerleme takibi.",
     "q3": "Ekipman gerekiyor mu?",
     "a3": "Hayır. Ev programı sadece vücut ağırlığı kullanır. Dambılın ya da salonun varsa istediğin zaman modu değiştir.",
     "q4": "Tamamen yeni başlıyorum. Başlayabilir miyim?",
@@ -94,10 +94,10 @@
     "q6": "Topluluk güvenli mi?",
     "a6": "Toplulukta net kurallar, mesaj bildirme, engelleme ve moderatörler var. Sohbet etmek için 13 yaşında veya daha büyük olmalısın.",
     "q7": "Koçlar bir animeden mi?",
-    "a7": "Hayır — Level Up Dojo için yaratılmış özgün karakterler, yani onlarla ilk kez burada tanışıyorsun.",
+    "a7": "Hayır — Level Up Dojo için yaratılmış özgün karakterler. Yüzleri gölgede kalır; emekleri konuşur.",
     "finalTitle": "İlk seviye atlaman bir antrenman uzağında.",
     "finalBody": "Ücretsiz. Ekipman gerekmez. Koçun seni bekliyor.",
-    "footer": "Level Up Dojo — anime hayranları ve herkes için ücretsiz antrenmanlar."
+    "footer": "Level Up Dojo — anime hayranları ve herkes için ciddi antrenman."
   },
   "auth": {
     "sideTitle": "Antrenman arkın burada başlıyor.",
@@ -674,7 +674,6 @@
       "bun": "Topuz",
       "buzz": "Sıfır",
       "wild": "Vahşi",
-      "twin": "Çift kuyruk",
       "crest": "İbik",
       "black": "Siyah",
       "blonde": "Sarı",
@@ -696,7 +695,6 @@
       "none": "Yok",
       "cap": "Şapka",
       "band": "Kafa bandı",
-      "neko": "Kedi kulakları",
       "horns": "Boynuzlar",
       "crown": "Taç",
       "ember": "Kor",
@@ -709,7 +707,9 @@
       "headphones": "Kulaklık",
       "scarf": "Atkı",
       "dumbbell": "Dambıl",
-      "medal": "Madalya"
+      "medal": "Madalya",
+      "topknot": "Topuz",
+      "hood": "Kapüşon"
     }
   },
   "bosses": {

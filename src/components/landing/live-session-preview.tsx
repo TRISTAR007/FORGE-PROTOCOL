@@ -9,11 +9,11 @@ import { getCoach } from '@/lib/coaches';
 import { cn } from '@/lib/utils';
 
 const DEMO = [
-  { type: 'work', coach: 'kaito', name: 'Diamond Push-up', line: "Diamond push-ups! Every single one counts — go!", seconds: 12, set: 'Set 2 of 4' },
-  { type: 'rest', coach: 'kaito', name: 'Plank', line: 'Great set! Rest up. Plank is waiting for you!', seconds: 8, set: 'Set 2 of 4' },
-  { type: 'work', coach: 'aiko', name: 'Plank', line: "Hold. Don't let the cold reach your core.", seconds: 12, set: 'Set 1 of 3' },
-  { type: 'rest', coach: 'mika', name: 'Jumping Jack', line: "Water break! Then jumping jacks — you've got this!", seconds: 8, set: 'Set 1 of 3' },
-  { type: 'work', coach: 'mika', name: 'Jumping Jack', line: 'Keep the rhythm, superstar!', seconds: 12, set: 'Set 1 of 3' },
+  { type: 'work', coach: 'kaito', name: 'Diamond Push-up', line: 'Diamond push-ups. Control every rep.', seconds: 12, set: 'Set 2 of 4' },
+  { type: 'rest', coach: 'kaito', name: 'Plank', line: 'Breathe. Plank is next.', seconds: 8, set: 'Set 2 of 4' },
+  { type: 'work', coach: 'ren', name: 'Plank', line: 'Hold. Stillness is strength.', seconds: 12, set: 'Set 1 of 3' },
+  { type: 'rest', coach: 'zara', name: 'Jumping Jack', line: 'Breathe. Then jumping jacks.', seconds: 8, set: 'Set 1 of 3' },
+  { type: 'work', coach: 'zara', name: 'Jumping Jack', line: 'Fast feet. Keep the pace.', seconds: 12, set: 'Set 1 of 3' },
 ] as const;
 
 /** A looping, self-running demo of the guided session player for the landing page. */

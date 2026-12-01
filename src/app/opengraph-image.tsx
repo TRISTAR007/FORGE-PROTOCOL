@@ -13,7 +13,7 @@ async function coachDataUri(id: string) {
 }
 
 export default async function OpengraphImage() {
-  const coaches = await Promise.all(['kaito', 'mika', 'zara', 'ryu'].map(coachDataUri));
+  const coaches = await Promise.all(['kaito', 'zara', 'ryu', 'leo'].map(coachDataUri));
 
   return new ImageResponse(
     (

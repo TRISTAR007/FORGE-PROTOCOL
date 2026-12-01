@@ -15,7 +15,7 @@ const config: CapacitorConfig = {
   appId: 'com.levelupdojo.app',
   appName: 'Level Up Dojo',
   webDir: 'native-shell',
-  backgroundColor: '#0C0A1D',
+  backgroundColor: '#121216',
   server: {
     url: serverUrl,
     cleartext: false,
@@ -31,15 +31,15 @@ const config: CapacitorConfig = {
     SplashScreen: {
       launchShowDuration: 3000,
       launchAutoHide: false,
-      backgroundColor: '#0C0A1D',
+      backgroundColor: '#121216',
       showSpinner: false,
     },
     StatusBar: {
       style: 'DARK',
-      backgroundColor: '#0C0A1D',
+      backgroundColor: '#121216',
     },
     LocalNotifications: {
-      iconColor: '#FF4D94',
+      iconColor: '#9A8FE0',
     },
   },
 };

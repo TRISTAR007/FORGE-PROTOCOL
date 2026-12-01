@@ -147,11 +147,11 @@ export function ProfileForm({
             ))}
           </ul>
           <label className="mt-4 flex items-center gap-2.5 text-sm text-ink">
-            <input type="checkbox" checked={age} onChange={(e) => setAge(e.target.checked)} className="h-4 w-4 accent-[#FF4D94]" />
+            <input type="checkbox" checked={age} onChange={(e) => setAge(e.target.checked)} className="h-4 w-4 accent-[#9A8FE0]" />
             {t('ageConfirm')}
           </label>
           <label className="mt-2 flex items-center gap-2.5 text-sm text-ink">
-            <input type="checkbox" checked={rules} onChange={(e) => setRules(e.target.checked)} className="h-4 w-4 accent-[#FF4D94]" />
+            <input type="checkbox" checked={rules} onChange={(e) => setRules(e.target.checked)} className="h-4 w-4 accent-[#9A8FE0]" />
             {t('rulesAccept')}
           </label>
         </div>

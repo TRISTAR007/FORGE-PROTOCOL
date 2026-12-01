@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Dela_Gothic_One, M_PLUS_Rounded_1c, JetBrains_Mono } from 'next/font/google';
+import { Oswald, Inter, JetBrains_Mono } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getMessages } from 'next-intl/server';
 import { ServiceWorkerRegistration } from '@/components/pwa/service-worker';
@@ -8,18 +8,18 @@ import { RTL_LOCALES, type Locale } from '@/i18n/config';
 import { APP_NAME } from '@/lib/brand';
 import './globals.css';
 
-// Heavy, poster-style display face with an anime title-card feel.
-const display = Dela_Gothic_One({
+// Condensed, poster-style display face (used uppercase) — gym poster / manga title card.
+const display = Oswald({
   subsets: ['latin'],
-  weight: '400',
+  weight: ['500', '600', '700'],
   variable: '--font-display',
   display: 'swap',
 });
 
-// Friendly rounded body face. CJK, Hindi and Arabic text falls back to the system's native fonts.
-const body = M_PLUS_Rounded_1c({
+// Clean, neutral body face. CJK, Hindi and Arabic text falls back to the system's native fonts.
+const body = Inter({
   subsets: ['latin'],
-  weight: ['400', '500', '700', '800'],
+  weight: ['400', '500', '600', '700', '800'],
   variable: '--font-body',
   display: 'swap',
 });
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#0C0A1D',
+  themeColor: '#121216',
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',

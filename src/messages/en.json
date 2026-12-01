@@ -44,10 +44,10 @@
     "legend": "Legend"
   },
   "landing": {
-    "badge": "Free forever · Anime coaches · Global community",
+    "badge": "Free forever · Fighter coaches · Global community",
     "titleA": "Level up in real life.",
     "titleB": "Your training arc starts today.",
-    "subtitle": "Free home and gym workouts guided by an original cast of anime-style coaches — with voice coaching, XP, belts and a worldwide community to train with.",
+    "subtitle": "Serious home and gym training led by five original fighter-coaches — with a live demo for every move, voice coaching, XP, ranks and a worldwide community.",
     "ctaStart": "Start training — free",
     "ctaContinue": "Continue your training",
     "ctaSignIn": "I already have an account",
@@ -59,7 +59,7 @@
     "statCoaches": "Coaches",
     "statLanguages": "Languages",
     "coachesTitle": "Meet your coaches",
-    "coachesSubtitle": "Eight original characters, each with their own specialty, personality and voice. Pick one — switch any time.",
+    "coachesSubtitle": "Five original fighters, each with their own discipline. Pick one — switch any time.",
     "featuresTitle": "Everything you need to level up",
     "f1Title": "A 365-day training arc",
     "f1Body": "Six phases that genuinely get harder — at home with no equipment, with dumbbells, or in a full gym.",
@@ -84,7 +84,7 @@
     "q1": "Is it really free?",
     "a1": "Yes. Every workout, coach, Training Arc and the community are free.",
     "q2": "Do I need to like anime?",
-    "a2": "Not at all. The coaches add personality and fun, but the training is real: clear instructions, sets, reps, rest timers and progress tracking.",
+    "a2": "Not at all. The coaches bring the attitude, but the training is real: live demos, sets, reps, rest timers and progress tracking.",
     "q3": "Do I need equipment?",
     "a3": "No. The home program uses only bodyweight. If you have dumbbells or a gym, switch modes any time for heavier training.",
     "q4": "I'm a complete beginner. Can I start?",
@@ -94,10 +94,10 @@
     "q6": "Is the community safe?",
     "a6": "The community has clear rules, message reporting, blocking and moderators. You must be 13 or older to chat.",
     "q7": "Are the coaches from an anime?",
-    "a7": "No — they're an original cast created for Level Up Dojo, so you'll meet them here first.",
+    "a7": "No — they're an original cast created for Level Up Dojo. Their faces stay in the shadows; their work speaks for them.",
     "finalTitle": "Your first level-up is one workout away.",
     "finalBody": "Free. No equipment needed. Your coach is waiting.",
-    "footer": "Level Up Dojo — free workouts for anime fans and everyone else."
+    "footer": "Level Up Dojo — serious training for anime fans and everyone else."
   },
   "auth": {
     "sideTitle": "Your training arc starts here.",
@@ -674,7 +674,6 @@
       "bun": "Bun",
       "buzz": "Buzz cut",
       "wild": "Wild",
-      "twin": "Twin tails",
       "crest": "Crest",
       "black": "Black",
       "blonde": "Blonde",
@@ -696,7 +695,6 @@
       "none": "None",
       "cap": "Cap",
       "band": "Headband",
-      "neko": "Cat ears",
       "horns": "Horns",
       "crown": "Crown",
       "ember": "Ember",
@@ -709,7 +707,9 @@
       "headphones": "Headphones",
       "scarf": "Scarf",
       "dumbbell": "Dumbbell",
-      "medal": "Medal"
+      "medal": "Medal",
+      "topknot": "Top knot",
+      "hood": "Hood"
     }
   },
   "bosses": {

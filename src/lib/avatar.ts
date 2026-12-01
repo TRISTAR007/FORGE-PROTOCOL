@@ -2,7 +2,7 @@ import { DEFAULT_AVATAR, type AvatarConfig } from '@/lib/types';
 import { RANKS, type Rank } from '@/lib/program/levels';
 
 /**
- * The person's own hero avatar: an original chibi-style bust drawn in SVG
+ * The person's own hero avatar: an original faceless silhouette drawn in SVG
  * (see components/hero/hero-avatar). Parts unlock as you train — levels,
  * ranks, beaten Arc bosses and finished quests.
  */
@@ -50,7 +50,7 @@ export const HAIR_STYLES: AvatarItem[] = [
   { id: 'bun' },
   { id: 'buzz' },
   { id: 'wild', unlock: { level: 10 } },
-  { id: 'twin', unlock: { level: 12 } },
+  { id: 'topknot', unlock: { level: 12 } },
   { id: 'crest', unlock: { rank: 'A' } },
 ];
 
@@ -90,7 +90,7 @@ export const HEADGEAR: AvatarItem[] = [
   { id: 'none' },
   { id: 'cap' },
   { id: 'band', unlock: { level: 3 } },
-  { id: 'neko', unlock: { quests: 25 } },
+  { id: 'hood', unlock: { quests: 25 } },
   { id: 'horns', unlock: { bosses: 2 } },
   { id: 'crown', unlock: { rank: 'SS' } },
 ];
@@ -118,7 +118,6 @@ export const AVATAR_SLOTS: { slot: AvatarSlot; items: AvatarItem[]; swatch: bool
   { slot: 'hair', items: HAIR_STYLES, swatch: false },
   { slot: 'hairColor', items: HAIR_COLORS, swatch: true },
   { slot: 'eyes', items: EYE_COLORS, swatch: true },
-  { slot: 'skin', items: SKIN_TONES, swatch: true },
   { slot: 'outfit', items: OUTFITS, swatch: false },
   { slot: 'outfitColor', items: OUTFIT_COLORS, swatch: true },
   { slot: 'headgear', items: HEADGEAR, swatch: false },

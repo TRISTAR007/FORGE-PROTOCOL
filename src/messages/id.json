@@ -44,10 +44,10 @@
     "legend": "Legenda"
   },
   "landing": {
-    "badge": "Gratis selamanya · Pelatih anime · Komunitas global",
+    "badge": "Gratis selamanya · Coach petarung · Komunitas global",
     "titleA": "Naik level di dunia nyata.",
     "titleB": "Arc latihanmu dimulai hari ini.",
-    "subtitle": "Latihan gratis di rumah dan di gym, dipandu tim pelatih orisinal bergaya anime — dengan suara, XP, sabuk, dan komunitas dari seluruh dunia.",
+    "subtitle": "Latihan serius di rumah dan gym dipandu lima petarung orisinal — dengan demo animasi untuk setiap gerakan, panduan suara, XP, rank, dan komunitas dunia.",
     "ctaStart": "Mulai latihan gratis",
     "ctaContinue": "Lanjutkan latihanmu",
     "ctaSignIn": "Aku sudah punya akun",
@@ -59,7 +59,7 @@
     "statCoaches": "Pelatih",
     "statLanguages": "Bahasa",
     "coachesTitle": "Kenalan dengan pelatihmu",
-    "coachesSubtitle": "Delapan karakter orisinal, masing-masing dengan keahlian, kepribadian, dan suara sendiri. Pilih satu — bisa diganti kapan saja.",
+    "coachesSubtitle": "Lima petarung orisinal, masing-masing dengan disiplinnya. Pilih satu — ganti kapan saja.",
     "featuresTitle": "Semua yang kamu butuhkan untuk naik level",
     "f1Title": "Arc latihan 365 hari",
     "f1Body": "Enam fase yang benar-benar makin berat — di rumah tanpa alat, dengan dumbel, atau di gym lengkap.",
@@ -84,7 +84,7 @@
     "q1": "Benar-benar gratis?",
     "a1": "Ya. Semua latihan, pelatih, Arc, dan komunitas gratis.",
     "q2": "Harus suka anime?",
-    "a2": "Sama sekali tidak. Pelatih menambah keseruan dan kepribadian, tapi latihannya serius: instruksi jelas, set, repetisi, timer istirahat, dan pelacakan progres.",
+    "a2": "Sama sekali tidak. Coach membawa semangat, tapi latihannya nyata: demo animasi, set, repetisi, timer istirahat, dan pelacakan progres.",
     "q3": "Butuh alat?",
     "a3": "Tidak. Program rumah hanya memakai berat badan. Kalau punya dumbel atau gym, ganti mode kapan saja.",
     "q4": "Aku benar-benar pemula. Bisa mulai?",
@@ -94,10 +94,10 @@
     "q6": "Apakah komunitasnya aman?",
     "a6": "Komunitas punya aturan jelas, laporan pesan, blokir, dan moderator. Kamu harus berusia 13 tahun ke atas untuk chat.",
     "q7": "Apakah pelatihnya dari anime tertentu?",
-    "a7": "Tidak — mereka karakter orisinal yang dibuat untuk Level Up Dojo, jadi kamu bertemu mereka pertama kali di sini.",
+    "a7": "Bukan — mereka karakter orisinal yang dibuat untuk Level Up Dojo. Wajah mereka tersembunyi di bayangan; kerja keras mereka yang berbicara.",
     "finalTitle": "Naik level pertamamu cuma satu latihan lagi.",
     "finalBody": "Gratis. Tanpa alat. Pelatihmu sudah menunggu.",
-    "footer": "Level Up Dojo — latihan gratis untuk penggemar anime dan semua orang."
+    "footer": "Level Up Dojo — latihan serius untuk penggemar anime dan semua orang."
   },
   "auth": {
     "sideTitle": "Arc latihanmu dimulai di sini.",
@@ -674,7 +674,6 @@
       "bun": "Cepol",
       "buzz": "Cepak",
       "wild": "Liar",
-      "twin": "Kuncir dua",
       "crest": "Jambul",
       "black": "Hitam",
       "blonde": "Pirang",
@@ -696,7 +695,6 @@
       "none": "Tidak ada",
       "cap": "Topi",
       "band": "Ikat kepala",
-      "neko": "Telinga kucing",
       "horns": "Tanduk",
       "crown": "Mahkota",
       "ember": "Bara",
@@ -709,7 +707,9 @@
       "headphones": "Headphone",
       "scarf": "Syal",
       "dumbbell": "Dumbel",
-      "medal": "Medali"
+      "medal": "Medali",
+      "topknot": "Cepol atas",
+      "hood": "Tudung"
     }
   },
   "bosses": {

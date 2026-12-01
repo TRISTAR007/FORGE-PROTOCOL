@@ -64,10 +64,34 @@ export function speak(text: string) {
   }
 }
 
-export function stopSpeech() {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+let activeClip: HTMLAudioElement | null = null;
+
+/**
+ * Plays a recorded voice clip. Resolves false if it can't play (missing
+ * file, blocked autoplay, offline) so the caller can fall back to speech.
+ */
+export function playClip(url: string): Promise<boolean> {
+  if (typeof window === 'undefined' || typeof Audio === 'undefined') return Promise.resolve(false);
   try {
-    window.speechSynthesis.cancel();
+    activeClip?.pause();
+    window.speechSynthesis?.cancel();
+    const clip = new Audio(url);
+    activeClip = clip;
+    return clip.play().then(
+      () => true,
+      () => false
+    );
+  } catch {
+    return Promise.resolve(false);
+  }
+}
+
+export function stopSpeech() {
+  if (typeof window === 'undefined') return;
+  try {
+    activeClip?.pause();
+    activeClip = null;
+    window.speechSynthesis?.cancel();
   } catch {
     // ignore
   }

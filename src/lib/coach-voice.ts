@@ -1,11 +1,12 @@
 /**
- * Coach voices on the browser's built-in speech engine (free, offline-
- * capable, no API keys). Each coach gets their own pitch + speaking rate
- * and a voice of the preferred gender when the device has one, in the
- * person's language. English speakers hear each coach's own personality
- * lines; other languages use translated generic lines.
+ * Coach voices. Fixed English lines (greetings, starts, finishes, records)
+ * play as studio-quality recorded clips when they exist (see coach-audio);
+ * everything else — lines with live numbers and all other languages — uses
+ * the browser's speech engine with a per-coach pitch and pace.
  */
 import { fillLine, pickLine, type Coach, type CoachEvent } from '@/lib/coaches';
+import { clipFor } from '@/lib/coach-audio';
+import { playClip } from '@/lib/session-cues';
 
 const FEMALE_HINTS = [
   'female', 'woman', 'zira', 'samantha', 'victoria', 'karen', 'moira', 'tessa', 'fiona', 'susan', 'hazel', 'aria',
@@ -61,6 +62,21 @@ export function pickVoice(lang: string, gender: 'female' | 'male'): SpeechSynthe
     }
   }
   return best;
+}
+
+/**
+ * Speaks a line in the coach's voice: the recorded clip for this exact line
+ * when there is one (English only), otherwise the speech engine.
+ */
+export function speakCoachLine(coach: Coach, event: CoachEvent, seed: number, text: string, lang: string) {
+  const clip = lang.startsWith('en') ? clipFor(coach.id, event, seed, coach.lines[event].length) : null;
+  if (!clip) {
+    speakAsCoach(coach, text, lang);
+    return;
+  }
+  void playClip(clip).then((ok) => {
+    if (!ok) speakAsCoach(coach, text, lang);
+  });
 }
 
 /** Speaks `text` in the coach's voice. `lang` is a BCP-47 tag like "en-US" or "ja-JP". */

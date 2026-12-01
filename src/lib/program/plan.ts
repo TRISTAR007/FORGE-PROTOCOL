@@ -6,7 +6,7 @@ import { isStressful } from './safety';
 /** Which coach suits each goal best (shown on the plan summary). */
 export const GOAL_COACH: Record<PlanGoal, CoachId> = {
   strength: 'ryu',
-  fatLoss: 'mika',
+  fatLoss: 'zara',
   endurance: 'zara',
   flexibility: 'ren',
   general: 'kaito',

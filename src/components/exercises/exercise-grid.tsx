@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import Image from 'next/image';
+import { ExerciseAnimation } from './exercise-animation';
 import { Dumbbell, Heart, Search, X } from 'lucide-react';
 import { EQUIPMENT_LABELS, EXERCISES, exerciseEquipment } from '@/lib/program/exercises';
 import { Badge } from '@/components/ui/badge';
@@ -173,22 +173,10 @@ export function ExerciseGrid({ onSelect }: { onSelect: (exercise: Exercise) => v
               >
                 <button onClick={() => onSelect(exercise)} className="block w-full text-left">
                   <div className="relative aspect-square w-full bg-surface-raised">
-                    {exercise.image ? (
-                      <Image
-                        src={exercise.image}
-                        alt={exercise.name}
-                        fill
-                        className="object-cover transition-transform duration-300 group-hover:scale-105"
-                        sizes="(min-width: 1024px) 220px, (min-width: 640px) 33vw, 50vw"
-                      />
-                    ) : (
-                      <div className="flex h-full w-full flex-col items-center justify-center gap-1.5 text-ink-faint">
-                        <Dumbbell size={28} strokeWidth={1.5} />
-                        <span className="px-3 text-center font-mono text-[10px] uppercase tracking-wider">
-                          {exercise.muscles.slice(0, 2).join(' · ')}
-                        </span>
-                      </div>
-                    )}
+                    <ExerciseAnimation exerciseKey={exercise.key} category={exercise.category} title={exercise.name} />
+                    <span className="absolute bottom-1.5 start-2 flex items-center gap-1 font-mono text-[9px] uppercase tracking-wider text-ink-faint">
+                      <Dumbbell size={10} /> {exercise.muscles.slice(0, 2).join(' · ')}
+                    </span>
                   </div>
                   <div className="p-3">
                     <p className="truncate text-sm font-medium text-ink">{exercise.name}</p>

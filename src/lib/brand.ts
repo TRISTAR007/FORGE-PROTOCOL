@@ -13,18 +13,18 @@ export const LOGO_PATHS = ['M5 13.5 12 6.5l7 7', 'M5 19.5l7-7 7 7'];
 export const LOGO_SPARK = 'M19 2.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z';
 
 export const BRAND = {
-  bg: '#0C0A1D',
-  surface: '#16122E',
-  surfaceRaised: '#1E1940',
-  line: '#2E2758',
-  ink: '#F6F2FF',
-  muted: '#BDB5E0',
-  faint: '#9C94C6',
-  primary: '#FF4D94',
-  violet: '#8B5CF6',
-  gold: '#FFC94A',
-  aqua: '#3DE3F5',
-  ok: '#4ADE80',
+  bg: '#121216',
+  surface: '#1C1C22',
+  surfaceRaised: '#24242B',
+  line: '#33333D',
+  ink: '#EDEBF2',
+  muted: '#B0ADBC',
+  faint: '#8A8797',
+  primary: '#9A8FE0',
+  violet: '#5E54A8',
+  gold: '#D4A84F',
+  aqua: '#6CB4D9',
+  ok: '#5BBF85',
 };
 
 /** CSS gradient used on the logo tile and primary hero accents. */

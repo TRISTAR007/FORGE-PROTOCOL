@@ -68,7 +68,7 @@ export function QuickPicks({ seed }: { seed: number }) {
           </div>
           <div className="flex items-center justify-between gap-3">
             <div className="flex -space-x-3 rtl:space-x-reverse">
-              {['mika', 'zara', 'leo', 'nova'].map((id) => (
+              {['zara', 'leo', 'ryu', 'ren'].map((id) => (
                 <CoachAvatar key={id} coach={getCoach(id)} size={34} className="ring-2 ring-surface" />
               ))}
             </div>

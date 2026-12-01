@@ -58,7 +58,7 @@ function ReportDialog({
               reason === r ? 'border-forge/60 bg-forge-dim/40 text-ink' : 'border-line text-ink-muted'
             )}
           >
-            <input type="radio" name="report-reason" checked={reason === r} onChange={() => setReason(r)} className="accent-[#FF4D94]" />
+            <input type="radio" name="report-reason" checked={reason === r} onChange={() => setReason(r)} className="accent-[#9A8FE0]" />
             {t(`reasons.${r}`)}
           </label>
         ))}

@@ -66,16 +66,16 @@ export interface Belt {
 
 /** Original dojo ranks (no anime-franchise ranks). */
 export const BELTS: Belt[] = [
-  { id: 'white', key: 'white', minLevel: 1, color: '#F6F2FF', text: '#0C0A1D' },
-  { id: 'yellow', key: 'yellow', minLevel: 3, color: '#FFD84A', text: '#0C0A1D' },
-  { id: 'orange', key: 'orange', minLevel: 6, color: '#FF9A3D', text: '#0C0A1D' },
-  { id: 'green', key: 'green', minLevel: 9, color: '#4ADE80', text: '#0C0A1D' },
+  { id: 'white', key: 'white', minLevel: 1, color: '#F6F2FF', text: '#121216' },
+  { id: 'yellow', key: 'yellow', minLevel: 3, color: '#FFD84A', text: '#121216' },
+  { id: 'orange', key: 'orange', minLevel: 6, color: '#FF9A3D', text: '#121216' },
+  { id: 'green', key: 'green', minLevel: 9, color: '#4ADE80', text: '#121216' },
   { id: 'blue', key: 'blue', minLevel: 13, color: '#5B8CFF', text: '#FFFFFF' },
   { id: 'purple', key: 'purple', minLevel: 17, color: '#8B5CF6', text: '#FFFFFF' },
   { id: 'brown', key: 'brown', minLevel: 21, color: '#9C6B3F', text: '#FFFFFF' },
   { id: 'red', key: 'red', minLevel: 26, color: '#FF4D6A', text: '#FFFFFF' },
   { id: 'black', key: 'black', minLevel: 31, color: '#111018', text: '#FFC94A' },
-  { id: 'legend', key: 'legend', minLevel: 41, color: '#FFC94A', text: '#0C0A1D' },
+  { id: 'legend', key: 'legend', minLevel: 41, color: '#FFC94A', text: '#121216' },
 ];
 
 export function beltForLevel(level: number): Belt {
@@ -100,7 +100,7 @@ export const RANKS: Rank[] = [
   { id: 'C', minLevel: 10, color: '#38BDF8' },
   { id: 'B', minLevel: 15, color: '#818CF8' },
   { id: 'A', minLevel: 20, color: '#C084FC' },
-  { id: 'S', minLevel: 28, color: '#FF4D94' },
+  { id: 'S', minLevel: 28, color: '#E0525E' },
   { id: 'SS', minLevel: 36, color: '#FF9A3D' },
   { id: 'SSS', minLevel: 45, color: '#FFC94A' },
 ];

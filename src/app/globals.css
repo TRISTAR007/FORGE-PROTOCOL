@@ -29,9 +29,9 @@
     pointer-events: none;
     transform: translateZ(0);
     background-image:
-      radial-gradient(1200px 600px at 85% -10%, rgba(139, 92, 246, 0.16), transparent 60%),
-      radial-gradient(900px 500px at -10% 110%, rgba(255, 77, 148, 0.1), transparent 60%),
-      radial-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+      radial-gradient(1100px 560px at 85% -10%, rgba(154, 143, 224, 0.09), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(224, 82, 94, 0.05), transparent 60%),
+      radial-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px);
     background-size:
       auto,
       auto,
@@ -79,14 +79,14 @@
 
   /* Pink → violet gradient text for brand highlights. */
   .text-gradient {
-    background-image: linear-gradient(135deg, #ff4d94 0%, #a78bfa 100%);
+    background-image: linear-gradient(135deg, #f2f0f7 0%, #9a8fe0 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
   }
 
   .text-gold-gradient {
-    background-image: linear-gradient(135deg, #ffd877 0%, #ff8a3d 100%);
+    background-image: linear-gradient(135deg, #e2bd6c 0%, #b8862f 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -96,11 +96,17 @@
   .speed-lines {
     background-image: repeating-conic-gradient(
       from 0deg at 50% 50%,
-      rgba(255, 255, 255, 0.07) 0deg 1.2deg,
+      rgba(255, 255, 255, 0.04) 0deg 1.2deg,
       transparent 1.2deg 7deg
     );
     -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent 18%, black 70%);
     mask-image: radial-gradient(circle at 50% 50%, transparent 18%, black 70%);
+  }
+
+  /* Poster-style headings: condensed and uppercase (no effect on CJK / Arabic scripts). */
+  .font-display {
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
   }
 
   /* Manga screentone dots for panels. */

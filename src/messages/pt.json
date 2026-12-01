@@ -44,10 +44,10 @@
     "legend": "Lenda"
   },
   "landing": {
-    "badge": "Grátis para sempre · Treinadores anime · Comunidade global",
+    "badge": "Grátis para sempre · Coaches lutadores · Comunidade global",
     "titleA": "Suba de nível na vida real.",
     "titleB": "Seu arco de treino começa hoje.",
-    "subtitle": "Treinos grátis em casa e na academia, guiados por um elenco original de treinadores estilo anime, com voz, XP, faixas e uma comunidade mundial.",
+    "subtitle": "Treino sério em casa e na academia guiado por cinco lutadores originais — com demonstração animada de cada exercício, voz, XP, ranks e uma comunidade mundial.",
     "ctaStart": "Comece a treinar grátis",
     "ctaContinue": "Continue seu treino",
     "ctaSignIn": "Já tenho uma conta",
@@ -59,7 +59,7 @@
     "statCoaches": "Treinadores",
     "statLanguages": "Idiomas",
     "coachesTitle": "Conheça seus treinadores",
-    "coachesSubtitle": "Oito personagens originais, cada um com sua especialidade, personalidade e voz. Escolha um e troque quando quiser.",
+    "coachesSubtitle": "Cinco lutadores originais, cada um com sua disciplina. Escolha um — troque quando quiser.",
     "featuresTitle": "Tudo o que você precisa para subir de nível",
     "f1Title": "Um arco de treino de 365 dias",
     "f1Body": "Seis fases que realmente ficam mais difíceis: em casa sem equipamento, com halteres ou numa academia completa.",
@@ -84,7 +84,7 @@
     "q1": "É grátis mesmo?",
     "a1": "Sim. Todos os treinos, treinadores, Arcos e a comunidade são grátis.",
     "q2": "Preciso gostar de anime?",
-    "a2": "De jeito nenhum. Os treinadores trazem personalidade e diversão, mas o treino é real: instruções claras, séries, repetições, cronômetros e acompanhamento.",
+    "a2": "De jeito nenhum. Os coaches trazem a atitude, mas o treino é real: demonstrações animadas, séries, repetições, descansos e acompanhamento do progresso.",
     "q3": "Preciso de equipamento?",
     "a3": "Não. O programa em casa usa só o peso do corpo. Se tiver halteres ou academia, troque de modo quando quiser.",
     "q4": "Sou totalmente iniciante. Posso começar?",
@@ -94,10 +94,10 @@
     "q6": "A comunidade é segura?",
     "a6": "A comunidade tem regras claras, denúncia de mensagens, bloqueio e moderadores. É preciso ter 13 anos ou mais para conversar.",
     "q7": "Os treinadores são de algum anime?",
-    "a7": "Não: eles são um elenco original criado para o Level Up Dojo, então você os conhece aqui primeiro.",
+    "a7": "Não — são personagens originais criados para o Level Up Dojo. Os rostos ficam nas sombras; o trabalho fala por eles.",
     "finalTitle": "Sua primeira subida de nível está a um treino de distância.",
     "finalBody": "Grátis. Sem equipamento. Seu treinador está esperando.",
-    "footer": "Level Up Dojo: treinos grátis para fãs de anime e para todo mundo."
+    "footer": "Level Up Dojo — treino sério para fãs de anime e para todo mundo."
   },
   "auth": {
     "sideTitle": "Seu arco de treino começa aqui.",
@@ -674,7 +674,6 @@
       "bun": "Coque",
       "buzz": "Raspado",
       "wild": "Selvagem",
-      "twin": "Maria-chiquinha",
       "crest": "Crista",
       "black": "Preto",
       "blonde": "Loiro",
@@ -696,7 +695,6 @@
       "none": "Nenhum",
       "cap": "Boné",
       "band": "Faixa",
-      "neko": "Orelhas de gato",
       "horns": "Chifres",
       "crown": "Coroa",
       "ember": "Brasa",
@@ -709,7 +707,9 @@
       "headphones": "Fones",
       "scarf": "Cachecol",
       "dumbbell": "Halter",
-      "medal": "Medalha"
+      "medal": "Medalha",
+      "topknot": "Coque alto",
+      "hood": "Capuz"
     }
   },
   "bosses": {

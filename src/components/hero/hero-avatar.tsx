@@ -3,7 +3,7 @@ import type { AvatarConfig } from '@/lib/types';
 import { colorOf } from '@/lib/avatar';
 import { cn } from '@/lib/utils';
 
-const INK = '#1A1325';
+const SILHOUETTE = '#16161C';
 
 /** Darkens (amount < 0) or lightens (amount > 0) a #RRGGBB color. */
 function shade(hex: string, amount: number): string {
@@ -19,13 +19,6 @@ function HairBack({ style, color }: { style: string; color: string }) {
   if (style === 'long')
     return <path d="M34 50 C32 30 46 24 60 24 C74 24 88 30 86 50 L91 98 Q76 102 71 88 L49 88 Q44 102 29 98 Z" fill={color} />;
   if (style === 'ponytail') return <path d="M78 38 C99 42 103 72 93 92 C89 76 87 60 77 50 Z" fill={color} />;
-  if (style === 'twin')
-    return (
-      <>
-        <path d="M39 42 C21 48 19 76 27 96 C32 80 34 62 41 51 Z" fill={color} />
-        <path d="M81 42 C99 48 101 76 93 96 C88 80 86 62 79 51 Z" fill={color} />
-      </>
-    );
   return null;
 }
 
@@ -73,12 +66,12 @@ function HairFront({ style, color }: { style: string; color: string }) {
           <path d="M50 36 L52 12 L58 24 L62 6 L66 24 L72 14 L70 36 Q60 32 50 36 Z" fill={color} />
         </>
       );
-    case 'twin':
+    case 'topknot':
       return (
         <>
           {short}
-          <circle cx={39} cy={45} r={3.5} fill="#FF4D94" />
-          <circle cx={81} cy={45} r={3.5} fill="#FF4D94" />
+          <path d="M55 27 C52 16 58 10 60 6 C63 12 68 16 65 27 Z" fill={color} />
+          <rect x={54} y={25} width={12} height={3} rx={1} fill="#0E0E12" />
           {shine}
         </>
       );
@@ -173,16 +166,11 @@ function Headgear({ id, hairColor }: { id: string; hairColor: string }) {
         <>
           <path d="M36 46 C36 26 84 26 84 46 Z" fill="#1F2937" />
           <path d="M60 44 C74 42 92 44 98 48 C88 51 70 49 60 47 Z" fill="#111827" />
-          <circle cx={60} cy={29} r={2} fill="#FF4D94" />
+          <circle cx={60} cy={29} r={2} fill="#6B6B78" />
         </>
       );
-    case 'neko':
-      return (
-        <>
-          <path d="M37 38 L39 16 L52 29 Z M83 38 L81 16 L68 29 Z" fill={hairColor} />
-          <path d="M41 32 L42 22 L48 29 Z M79 32 L78 22 L72 29 Z" fill="#FF9EC0" />
-        </>
-      );
+    case 'hood':
+      return <path d="M30 74 C24 22 96 22 90 74 L84 76 C86 44 72 34 60 34 C48 34 34 44 36 76 Z" fill={hairColor} />;
     case 'horns':
       return <path d="M43 33 C38 22 40 13 47 9 C45 17 47 24 51 30 Z M77 33 C82 22 80 13 73 9 C75 17 73 24 69 30 Z" fill="#E5E7EB" stroke="#9CA3AF" strokeWidth={1} />;
     case 'crown':
@@ -212,8 +200,8 @@ function Accessory({ id }: { id: string }) {
       return (
         <>
           <path d="M35 56 C33 22 87 22 85 56" stroke="#111827" strokeWidth={4} fill="none" />
-          <rect x={30} y={50} width={9} height={15} rx={3.5} fill="#FF4D94" />
-          <rect x={81} y={50} width={9} height={15} rx={3.5} fill="#FF4D94" />
+          <rect x={30} y={50} width={9} height={15} rx={3.5} fill="#3A3A45" />
+          <rect x={81} y={50} width={9} height={15} rx={3.5} fill="#3A3A45" />
         </>
       );
     case 'medal':
@@ -321,7 +309,7 @@ function Aura({ id, gid }: { id: string; gid: string }) {
 }
 
 /**
- * The person's hero avatar — an original chibi bust built from layers.
+ * The person's hero avatar — a faceless, rim-lit fighter silhouette built from layers.
  * Pure SVG (no images to download) and memoized, so it's cheap to show
  * in the top bar, chat and leaderboards.
  */
@@ -342,11 +330,11 @@ export const HeroAvatar = memo(function HeroAvatar({
   const uid = useId().replace(/:/g, '');
   const clipId = `hc${uid}`;
   const glowId = `hg${uid}`;
-  const skin = colorOf('skin', avatar.skin);
-  const skinShade = shade(skin, -0.18);
-  const hair = colorOf('hairColor', avatar.hairColor);
+  // Everything is a dark, rim-lit silhouette; colors only tint it.
+  const hair = shade(colorOf('hairColor', avatar.hairColor), -0.45);
   const eye = colorOf('eyes', avatar.eyes);
-  const outfit = colorOf('outfitColor', avatar.outfitColor);
+  const outfit = shade(colorOf('outfitColor', avatar.outfitColor), -0.35);
+  const rim = ring ?? '#9A8FE0';
   const auraColor = avatar.aura === 'none' ? '#8B5CF6' : colorOf('aura', avatar.aura);
 
   return (
@@ -370,30 +358,18 @@ export const HeroAvatar = memo(function HeroAvatar({
         </radialGradient>
       </defs>
       <g clipPath={`url(#${clipId})`}>
-        <rect width={120} height={120} fill="#1B1633" />
-        <circle cx={60} cy={60} r={58} fill="#241D45" />
+        <rect width={120} height={120} fill="#141418" />
+        <circle cx={60} cy={60} r={58} fill="#1E1E25" />
         <Aura id={avatar.aura} gid={glowId} />
         <HairBack style={avatar.hair} color={hair} />
-        <Outfit id={avatar.outfit} color={outfit} skin={skin} />
-        <rect x={53} y={72} width={14} height={16} fill={skinShade} />
-        <circle cx={38} cy={57} r={4.5} fill={skinShade} />
-        <circle cx={82} cy={57} r={4.5} fill={skinShade} />
-        <ellipse cx={60} cy={54} rx={22} ry={24} fill={skin} />
-        {/* Face */}
-        <ellipse cx={45} cy={65} rx={4} ry={2} fill="#FF7A9A" opacity={0.35} />
-        <ellipse cx={75} cy={65} rx={4} ry={2} fill="#FF7A9A" opacity={0.35} />
-        <path d="M45 50 Q51 47 56 49 M64 49 Q69 47 75 50" stroke={shade(hair, -0.2)} strokeWidth={1.8} fill="none" strokeLinecap="round" />
-        {[51, 69].map((cx) => (
-          <g key={cx}>
-            <ellipse cx={cx} cy={59} rx={3.6} ry={4.6} fill={eye} />
-            <ellipse cx={cx} cy={59.6} rx={1.8} ry={2.6} fill={INK} />
-            <circle cx={cx + 1.4} cy={57.2} r={1.3} fill="#fff" />
-            <circle cx={cx - 1.2} cy={61} r={0.6} fill="#fff" opacity={0.7} />
-            <path d={`M${cx - 6} 55 Q${cx} 51 ${cx + 6} 55`} stroke={INK} strokeWidth={2.2} fill="none" strokeLinecap="round" />
-          </g>
-        ))}
-        <path d="M60 62 L59.2 65" stroke={skinShade} strokeWidth={1.2} strokeLinecap="round" />
-        <path d="M56 69 Q60 72.5 64 69" stroke="#7A2E3A" strokeWidth={1.8} fill="none" strokeLinecap="round" />
+        <Outfit id={avatar.outfit} color={outfit} skin={SILHOUETTE} />
+        <rect x={53} y={72} width={14} height={16} fill={SILHOUETTE} />
+        <circle cx={38} cy={57} r={4.5} fill={SILHOUETTE} />
+        <circle cx={82} cy={57} r={4.5} fill={SILHOUETTE} />
+        <ellipse cx={60} cy={54} rx={22} ry={24} fill={SILHOUETTE} stroke={rim} strokeOpacity={0.75} strokeWidth={1.6} />
+        {/* No face — just a faint glint where the eyes are, in the chosen eye color. */}
+        <path d="M46 58 L55 59.6 M74 58 L65 59.6" stroke={eye} strokeOpacity={0.3} strokeWidth={5} strokeLinecap="round" />
+        <path d="M46 58 L55 59.6 M74 58 L65 59.6" stroke={eye} strokeWidth={1.8} strokeLinecap="round" />
         <HairFront style={avatar.hair} color={hair} />
         <Headgear id={avatar.headgear} hairColor={hair} />
         <Accessory id={avatar.accessory} />

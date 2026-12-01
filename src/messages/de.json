@@ -44,10 +44,10 @@
     "legend": "Legende"
   },
   "landing": {
-    "badge": "Für immer kostenlos · Anime-Coaches · Globale Community",
+    "badge": "Für immer kostenlos · Kämpfer-Coaches · Globale Community",
     "titleA": "Level up im echten Leben.",
     "titleB": "Dein Trainingsbogen beginnt heute.",
-    "subtitle": "Kostenlose Workouts für zu Hause und im Gym, angeleitet von einem eigenen Team aus Coaches im Anime-Stil – mit Sprachcoaching, XP, Gürteln und einer weltweiten Community.",
+    "subtitle": "Ernsthaftes Training zu Hause und im Studio mit fünf originalen Kämpfer-Coaches — mit animierter Demo für jede Übung, Sprachcoaching, XP, Rängen und einer weltweiten Community.",
     "ctaStart": "Kostenlos loslegen",
     "ctaContinue": "Training fortsetzen",
     "ctaSignIn": "Ich habe schon ein Konto",
@@ -59,7 +59,7 @@
     "statCoaches": "Coaches",
     "statLanguages": "Sprachen",
     "coachesTitle": "Lerne deine Coaches kennen",
-    "coachesSubtitle": "Acht eigene Charaktere, jeder mit eigener Spezialität, Persönlichkeit und Stimme. Wähl einen aus – wechseln geht jederzeit.",
+    "coachesSubtitle": "Fünf originale Kämpfer, jeder mit eigener Disziplin. Wähle einen — wechsle jederzeit.",
     "featuresTitle": "Alles, was du zum Leveln brauchst",
     "f1Title": "Ein 365-Tage-Trainingsbogen",
     "f1Body": "Sechs Phasen, die wirklich schwerer werden – zu Hause ohne Geräte, mit Kurzhanteln oder im voll ausgestatteten Gym.",
@@ -84,7 +84,7 @@
     "q1": "Ist es wirklich kostenlos?",
     "a1": "Ja. Alle Workouts, Coaches, Trainingsbögen und die Community sind kostenlos.",
     "q2": "Muss ich Anime mögen?",
-    "a2": "Überhaupt nicht. Die Coaches bringen Persönlichkeit und Spaß, aber das Training ist echt: klare Anleitungen, Sätze, Wiederholungen, Pausentimer und Fortschrittstracking.",
+    "a2": "Überhaupt nicht. Die Coaches bringen die Haltung, das Training ist echt: animierte Demos, Sätze, Wiederholungen, Pausentimer und Fortschrittstracking.",
     "q3": "Brauche ich Geräte?",
     "a3": "Nein. Das Heimprogramm nutzt nur dein Körpergewicht. Mit Kurzhanteln oder Gym kannst du jederzeit den Modus wechseln.",
     "q4": "Ich bin totaler Anfänger. Kann ich starten?",
@@ -94,10 +94,10 @@
     "q6": "Ist die Community sicher?",
     "a6": "Die Community hat klare Regeln, Meldefunktion, Blockieren und Moderatoren. Zum Chatten musst du mindestens 13 Jahre alt sein.",
     "q7": "Stammen die Coaches aus einem Anime?",
-    "a7": "Nein – sie sind ein eigenes Team, das für Level Up Dojo erschaffen wurde. Du triffst sie also hier zuerst.",
+    "a7": "Nein — sie sind eigene Figuren, erschaffen für Level Up Dojo. Ihre Gesichter bleiben im Schatten; ihre Arbeit spricht für sie.",
     "finalTitle": "Dein erstes Level-up ist nur ein Workout entfernt.",
     "finalBody": "Kostenlos. Keine Geräte nötig. Dein Coach wartet.",
-    "footer": "Level Up Dojo – kostenlose Workouts für Anime-Fans und alle anderen."
+    "footer": "Level Up Dojo — ernsthaftes Training für Anime-Fans und alle anderen."
   },
   "auth": {
     "sideTitle": "Dein Trainingsbogen beginnt hier.",
@@ -674,7 +674,6 @@
       "bun": "Dutt",
       "buzz": "Kurzgeschoren",
       "wild": "Wild",
-      "twin": "Zöpfe",
       "crest": "Kamm",
       "black": "Schwarz",
       "blonde": "Blond",
@@ -696,7 +695,6 @@
       "none": "Keins",
       "cap": "Kappe",
       "band": "Stirnband",
-      "neko": "Katzenohren",
       "horns": "Hörner",
       "crown": "Krone",
       "ember": "Glut",
@@ -709,7 +707,9 @@
       "headphones": "Kopfhörer",
       "scarf": "Schal",
       "dumbbell": "Hantel",
-      "medal": "Medaille"
+      "medal": "Medaille",
+      "topknot": "Haarknoten",
+      "hood": "Kapuze"
     }
   },
   "bosses": {
