@@ -359,12 +359,15 @@ export const MOVES: Record<string, Move> = {
     [800, 800]
   ),
 
+  // Legs stay straight and sweep up in an arc (a mid-point keeps the knees from folding).
   legRaise: move(
     [
-      { ...SUPINE, feet: [[162, 172], [160, 172]], toes: [0, 0] },
-      { ...SUPINE, feet: [[104, 108], [102, 108]], toes: [-90, -90] },
+      { ...SUPINE, feet: [[164, 170], [162, 170]], toes: [0, 0], knees: [1, 1] },
+      { ...SUPINE, feet: [[146, 124], [144, 124]], toes: [-45, -45], knees: [1, 1] },
+      { ...SUPINE, feet: [[104, 107], [102, 107]], toes: [-90, -90], knees: [1, 1] },
+      { ...SUPINE, feet: [[146, 124], [144, 124]], toes: [-45, -45], knees: [1, 1] },
     ],
-    [1000, 1000]
+    [700, 700, 700, 700]
   ),
 
   flutter: move(

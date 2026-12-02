@@ -9,7 +9,8 @@
  *
  * Bump VERSION to drop every old cache on the next visit.
  */
-const VERSION = 'v1';
+// v2: coach art and avatar were redrawn — drop images cached by v1.
+const VERSION = 'v2';
 const STATIC_CACHE = `forge-static-${VERSION}`;
 const PAGE_CACHE = `forge-pages-${VERSION}`;
 const OFFLINE_URL = '/offline';

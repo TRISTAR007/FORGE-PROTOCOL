@@ -630,13 +630,13 @@ export function SessionPlayer({
           )}
 
           <div className="mt-5 flex max-w-sm items-center gap-3">
-            <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-md border border-line bg-surface sm:h-36 sm:w-36">
+            <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-md border border-line bg-surface sm:h-44 sm:w-44">
               {shownExercise ? (
                 <ExerciseAnimation
                   key={shownExercise.key}
                   exerciseKey={shownExercise.key}
                   category={shownExercise.category}
-                  accent={coach.colors[0]}
+                  coachId={coach.id}
                   paused={paused}
                   title={shownExercise.name}
                 />

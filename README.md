@@ -18,7 +18,7 @@ A 365-day home and gym training app led by five original fighter-coaches, with a
 
 **Voices** — each coach's fixed English lines (greetings, session starts, finishes, records — 40 clips in `public/audio/coaches/`) were recorded with ElevenLabs library voices and play as audio. Lines with live numbers (sets, reps, seconds) and other languages use the browser's speech engine with a deep per-coach pitch and pace. See `src/lib/coach-audio.ts`.
 
-**Exercise animations** — every one of the 136 exercises has a looping animated demo: a faceless silhouette performing the move, rim-lit in the coach's color, with equipment drawn in (dumbbells, barbell, kettlebell, bench, box, bar, cable). Moves are written as a few key poses and solved with two-bone inverse kinematics (`src/lib/motion/`), so they're tiny, sharp at any size, work offline, and pause when off-screen.
+**Exercise animations** — every one of the 136 exercises has a looping animated demo performed by a coach: a muscular, faceless silhouette rim-lit in their color with their own details (Zero's messy hair, Rook's hood and taped hands, Vael's beard, Oni's size, Shin's topknot), with equipment drawn in (dumbbells, barbell, kettlebell, bench, box, bar, cable). Moves are written as a few key poses and solved with two-bone inverse kinematics (`src/lib/motion/`), so they're tiny, sharp at any size, work offline, and pause when off-screen.
 
 **Training**
 - A 365-day program in three versions — **Home (bodyweight)**, **Home (dumbbells)** and **Full gym** — across six phases that genuinely get harder.

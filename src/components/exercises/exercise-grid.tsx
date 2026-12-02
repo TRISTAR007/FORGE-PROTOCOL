@@ -174,12 +174,11 @@ export function ExerciseGrid({ onSelect }: { onSelect: (exercise: Exercise) => v
                 <button onClick={() => onSelect(exercise)} className="block w-full text-left">
                   <div className="relative aspect-square w-full bg-surface-raised">
                     <ExerciseAnimation exerciseKey={exercise.key} category={exercise.category} title={exercise.name} />
-                    <span className="absolute bottom-1.5 start-2 flex items-center gap-1 font-mono text-[9px] uppercase tracking-wider text-ink-faint">
-                      <Dumbbell size={10} /> {exercise.muscles.slice(0, 2).join(' · ')}
-                    </span>
+
                   </div>
                   <div className="p-3">
                     <p className="truncate text-sm font-medium text-ink">{exercise.name}</p>
+                    <p className="mt-0.5 truncate font-mono text-[10px] uppercase tracking-wider text-ink-faint">{exercise.muscles.slice(0, 2).join(" · ")}</p>
                     <div className="mt-1.5">
                       <Badge tone={DIFFICULTY_TONE[exercise.difficulty]}>{exercise.difficulty}</Badge>
                     </div>
