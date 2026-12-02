@@ -1,7 +1,9 @@
 'use client';
 
 import { memo, useEffect, useMemo, useRef } from 'react';
-import { moveForExercise } from '@/lib/motion/moves';
+import { moveForExercise, patternForExercise } from '@/lib/motion/moves';
+import { EXERCISE_VIDEOS, EXERCISE_VIDEOS_WEBM } from '@/lib/motion/videos';
+import { ExerciseVideo } from './exercise-video';
 import { dir, fitViewBox, poseAt, skeleton, type Move, type Prop, type Pt, type Skeleton } from '@/lib/motion/rig';
 import { getCoach, type CoachId } from '@/lib/coaches';
 import { EXERCISES, exerciseEquipment } from '@/lib/program/exercises';
@@ -120,7 +122,31 @@ const RADII: Record<Limb, [number, number]> = {
  * React renders), pauses when off-screen, and shows a still frame for
  * reduced-motion users.
  */
-export const ExerciseAnimation = memo(function ExerciseAnimation({
+/**
+ * Shows the rendered 3D clip for this exercise when one exists (exercise-specific
+ * first, then its movement pattern), otherwise the drawn coach silhouette.
+ */
+export const ExerciseAnimation = memo(function ExerciseAnimation(props: ExerciseAnimationProps) {
+  const { exerciseKey, category, title, paused } = props;
+  const clip = EXERCISE_VIDEOS.has(exerciseKey) ? exerciseKey : (() => {
+    const pattern = patternForExercise(exerciseKey, category);
+    return EXERCISE_VIDEOS.has(pattern) ? pattern : null;
+  })();
+  if (clip) return <ExerciseVideo name={clip} webm={EXERCISE_VIDEOS_WEBM.has(clip)} title={title} paused={paused} className={props.className} />;
+  return <SilhouetteAnimation {...props} />;
+});
+
+interface ExerciseAnimationProps {
+  exerciseKey: string;
+  category?: ExerciseCategory;
+  coachId?: string;
+  accent?: string;
+  className?: string;
+  title?: string;
+  paused?: boolean;
+}
+
+const SilhouetteAnimation = memo(function SilhouetteAnimation({
   exerciseKey,
   category,
   coachId,

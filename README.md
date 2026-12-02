@@ -18,6 +18,8 @@ A 365-day home and gym training app led by five original fighter-coaches, with a
 
 **Voices** — each coach's fixed English lines (greetings, session starts, finishes, records — 40 clips in `public/audio/coaches/`) were recorded with ElevenLabs library voices and play as audio. Lines with live numbers (sets, reps, seconds) and other languages use the browser's speech engine with a deep per-coach pitch and pace. See `src/lib/coach-audio.ts`.
 
+**3D exercise clips** — real 3D animations (Mixamo) rendered in Blender into short looping clips in the app's style: a dark, faceless figure with a coach-colored rim light in a charcoal studio. Drop Mixamo FBX files into `art/mixamo/` and run `npm run render:exercises` (needs Blender and ffmpeg); see [scripts/render-exercises/MIXAMO.md](scripts/render-exercises/MIXAMO.md) for the download list. Clips play only while on screen. Exercises without a clip use the drawn animation below.
+
 **Exercise animations** — every one of the 136 exercises has a looping animated demo performed by a coach: a muscular, faceless silhouette rim-lit in their color with their own details (Zero's messy hair, Rook's hood and taped hands, Vael's beard, Oni's size, Shin's topknot), with equipment drawn in (dumbbells, barbell, kettlebell, bench, box, bar, cable). Moves are written as a few key poses and solved with two-bone inverse kinematics (`src/lib/motion/`), so they're tiny, sharp at any size, work offline, and pause when off-screen.
 
 **Training**

@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "eslint .",
     "check:i18n": "node scripts/check-translations.mjs",
-    "cap:sync": "cap sync"
+    "cap:sync": "cap sync",
+    "render:exercises": "node scripts/render-exercises/build.mjs"
   },
   "dependencies": {
     "@capacitor/app": "^8.1.2",

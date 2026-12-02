@@ -14,8 +14,8 @@ export const config = {
      *   (browsers fetch these without a session; a login redirect would
      *   break installing the app)
      * - robots.txt, sitemap.xml and the social preview image (for crawlers)
-     * - image and audio files (coach voice clips)
+     * - image, audio and video files (coach voices, exercise clips)
      */
-    '/((?!_next/static|_next/image|favicon.ico|icon.svg|icons/|audio/|manifest.webmanifest|sw.js|robots.txt|sitemap.xml|opengraph-image|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)',
+    '/((?!_next/static|_next/image|favicon.ico|icon.svg|icons/|audio/|videos/|manifest.webmanifest|sw.js|robots.txt|sitemap.xml|opengraph-image|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)',
   ],
 };

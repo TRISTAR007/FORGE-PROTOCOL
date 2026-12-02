@@ -874,3 +874,8 @@ export function moveForExercise(key: string, category?: ExerciseCategory): Move 
 
 export const PATTERN_COUNT = Object.keys(MOVES).length;
 export const MAPPED_KEYS = Object.keys(MAP);
+
+/** The movement pattern an exercise uses (e.g. "pushup"), for picking a rendered clip. */
+export function patternForExercise(key: string, category?: ExerciseCategory): string {
+  return MAP[key]?.[0] ?? CATEGORY_FALLBACK[category ?? 'full'];
+}
